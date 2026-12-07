@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.impeccable/
+PRODUCT.md
+.claude/
+*.log
+.env
+*.pem
+id_*
+auth.json
+.DS_Store
